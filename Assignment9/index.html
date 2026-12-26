@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two jQuery Events</title>
+</head>
+<body>
+    <h1>jQuery Events</h1>
+    <button id="welcome-button" type="button">Click me</button>
+    <p id="click-message">The click event message will appear here.</p>
+
+    <label for="name">Type your name:</label>
+    <input id="name" type="text">
+    <p id="typing-message">The keyup event message will appear here.</p>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $("#welcome-button").on("click", function () {
+            $("#click-message").text("The button was clicked.");
+        });
+
+        $("#name").on("keyup", function () {
+            const name = $(this).val().trim();
+            $("#typing-message").text(name ? `You typed: ${name}` : "The keyup event message will appear here.");
+        });
+    </script>
+</body>
+</html>

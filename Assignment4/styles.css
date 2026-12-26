@@ -1,0 +1,199 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #303030;
+    font-family: Arial, sans-serif;
+}
+
+.college-header {
+    display: grid;
+    grid-template-columns: 130px 1fr 130px;
+    align-items: center;
+    min-height: 115px;
+    padding: 0.75rem 5%;
+    border-top: 8px solid #d63832;
+    background: #fff;
+    text-align: center;
+}
+
+.college-mark {
+    display: flex;
+    width: 74px;
+    height: 74px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #234b8d;
+    border-radius: 50%;
+    color: #234b8d;
+}
+
+.college-mark span {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.college-mark small {
+    font-size: 0.6rem;
+}
+
+.college-name h1 {
+    margin: 0;
+    color: #b82025;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+}
+
+.college-name p {
+    margin: 0;
+    color: #234b8d;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.college-notice {
+    margin: 0;
+    padding: 0.45rem 1rem;
+    background: #c91f24;
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background: #df3f43;
+}
+
+nav a {
+    padding: 1rem 1.1rem;
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+nav a:hover,
+nav a:focus,
+nav a.active {
+    background: #fff;
+    color: #272727;
+}
+
+.welcome {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    min-height: 430px;
+    padding: 4rem max(6%, calc((100% - 1100px) / 2));
+    background: #eee;
+}
+
+.welcome-copy {
+    max-width: 700px;
+}
+
+.welcome-copy h2 {
+    font-size: 1.6rem;
+    font-weight: normal;
+}
+
+.welcome-copy h2 span {
+    color: #df3f43;
+    font-weight: bold;
+}
+
+.welcome-copy p {
+    color: #686868;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+.learn-more {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.85rem 1.5rem;
+    background: #222;
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.learn-more:hover,
+.learn-more:focus {
+    background: #c91f24;
+}
+
+.information {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+.information h2 {
+    color: #b82025;
+}
+
+.information + .information {
+    padding-top: 0;
+}
+
+@media (max-width: 650px) {
+    .college-header {
+        grid-template-columns: 58px 1fr;
+        min-height: 100px;
+        padding: 0.75rem 1rem;
+        text-align: left;
+    }
+
+    .college-mark {
+        width: 48px;
+        height: 48px;
+    }
+
+    .college-mark span {
+        font-size: 1rem;
+    }
+
+    .college-mark small {
+        font-size: 0.5rem;
+    }
+
+    .college-name p {
+        font-size: 1rem;
+    }
+
+    .college-name h1 {
+        font-size: 1.65rem;
+    }
+
+    .college-notice {
+        font-size: 0.8rem;
+    }
+
+    nav a {
+        padding: 0.8rem;
+        font-size: 0.7rem;
+    }
+
+    .welcome {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding: 2.5rem 1.25rem;
+    }
+
+    .welcome-copy p {
+        text-align: left;
+    }
+}

@@ -1,0 +1,229 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 1.5rem;
+    background: #f1f0e9;
+    color: #26352b;
+    font-family: Arial, sans-serif;
+}
+
+.marksheet {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 14px;
+    border: 12px solid #378451;
+    background: #fff;
+    box-shadow: 0 3px 14px #0002;
+}
+
+.paper {
+    min-height: 1050px;
+    padding: 2rem 2.5rem;
+    border: 1px solid #b7c5b9;
+}
+
+.university-header {
+    display: grid;
+    grid-template-columns: 64px 1fr 64px;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    color: #386c4c;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.university-header h1 {
+    margin: 0;
+    font-size: clamp(1.2rem, 3vw, 1.8rem);
+}
+
+.university-header p {
+    margin: 0.25rem 0 0;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.university-header .document-title {
+    margin-top: 0.45rem;
+    color: #34463a;
+}
+
+.university-seal {
+    display: grid;
+    width: 54px;
+    height: 54px;
+    place-items: center;
+    border: 2px solid #548164;
+    border-radius: 50%;
+    font-size: 0.7rem;
+    font-weight: bold;
+}
+
+.candidate-details {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+    color: #333;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+.candidate-details dl,
+.candidate-details dl div {
+    margin: 0;
+}
+
+.candidate-details dl div {
+    display: grid;
+    grid-template-columns: minmax(115px, 1fr) 1.2fr;
+    gap: 0.4rem;
+    padding: 0.3rem 0;
+}
+
+.candidate-details dt {
+    color: #477454;
+    font-weight: bold;
+}
+
+.candidate-details dd {
+    margin: 0;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: collapse;
+    color: #333;
+    font-size: 0.77rem;
+}
+
+th,
+td {
+    padding: 0.34rem 0.3rem;
+    border: 1px solid #777;
+    text-align: center;
+}
+
+thead th {
+    color: #34463a;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+}
+
+tbody td:first-child,
+tbody th:first-child {
+    width: 34%;
+    text-align: left;
+}
+
+tbody td:first-child {
+    text-transform: uppercase;
+}
+
+.total-row,
+tfoot {
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+tfoot th {
+    padding: 0.5rem;
+    text-align: left;
+}
+
+.marksheet-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 2rem;
+    color: #333;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+}
+
+.marksheet-footer p {
+    margin: 0.35rem 0;
+}
+
+.controller {
+    align-self: center;
+    font-weight: bold;
+}
+
+@media (max-width: 650px) {
+    body {
+        padding: 0.5rem;
+    }
+
+    .marksheet {
+        padding: 7px;
+        border-width: 7px;
+    }
+
+    .paper {
+        min-height: 0;
+        padding: 1rem 0.75rem;
+    }
+
+    .university-header {
+        grid-template-columns: 42px 1fr;
+        text-align: left;
+    }
+
+    .university-seal {
+        width: 36px;
+        height: 36px;
+        font-size: 0.55rem;
+    }
+
+    .candidate-details {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .marksheet-footer {
+        flex-direction: column;
+    }
+}
+
+@media print {
+    @page {
+        size: A4;
+        margin: 12mm;
+    }
+
+    body {
+        padding: 0;
+        background: #fff;
+    }
+
+    .marksheet {
+        max-width: none;
+        margin: 0;
+        border-width: 8px;
+        box-shadow: none;
+    }
+
+    .paper {
+        min-height: 0;
+        padding: 1.2rem;
+    }
+
+    table {
+        min-width: 0;
+        font-size: 0.65rem;
+    }
+
+    th,
+    td {
+        padding: 0.25rem 0.15rem;
+    }
+}

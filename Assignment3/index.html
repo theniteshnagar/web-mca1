@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+
+    <form action="#" method="get">
+        <p>
+            <label for="full-name">Full name:</label>
+            <input type="text" id="full-name" name="fullName" required>
+        </p>
+        <p>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+            <label for="date-of-birth">Date of birth:</label>
+            <input type="date" id="date-of-birth" name="dateOfBirth">
+        </p>
+        <p>
+            <label for="course">Course:</label>
+            <select id="course" name="course" required>
+                <option value="">Choose a course</option>
+                <option value="mca">Master of Computer Applications</option>
+                <option value="bca">Bachelor of Computer Applications</option>
+                <option value="bsc-it">B.Sc. Information Technology</option>
+            </select>
+        </p>
+        <fieldset>
+            <legend>Gender</legend>
+            <label><input type="radio" name="gender" value="female"> Female</label>
+            <label><input type="radio" name="gender" value="male"> Male</label>
+            <label><input type="radio" name="gender" value="other"> Other</label>
+        </fieldset>
+        <p>
+            <label for="address">Address:</label><br>
+            <textarea id="address" name="address" rows="4" cols="35"></textarea>
+        </p>
+        <p>
+            <label>
+                <input type="checkbox" name="terms" required>
+                I confirm that the information above is correct.
+            </label>
+        </p>
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>
+    </form>
+</body>
+</html>
